@@ -1,20 +1,20 @@
 {
-  "name": "cloudformation_cli_python_lib",
-  "package": "cloudformation-cli-python-lib",
-  "version": "1.0.0",
-  "title": "مكتبة cloudformation_cli_python_lib — مكتبة cloudformation_cli_python_lib للغة APL للغة APL",
-  "description": "مكتبة cloudformation_cli_python_lib للغة APL. كلمات عربية للغة APL تلف حزمة cloudformation_cli_python_lib.",
-  "entry": "cloudformation_cli_python_lib_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cloudformation-cli-python-lib"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cloudformation_cli_python_lib"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cloudformation_cli_python_lib"
+ "name": "cloudformation_cli_python_lib",
+ "package": "cloudformation-cli-python-lib",
+ "version": "1.0.0",
+ "title": "مكتبة cloudformation_cli_python_lib للغة APL",
+ "description": "مكتبة cloudformation_cli_python_lib للغة APL. كلمات عربية للغة APL تلف حزمة cloudformation_cli_python_lib.",
+ "entry": "cloudformation_cli_python_lib_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cloudformation-cli-python-lib"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cloudformation_cli_python_lib"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cloudformation_cli_python_lib"
 }
